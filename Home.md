@@ -11,6 +11,7 @@ New machine installation:
 1. add `yarn` (invoke `corepack enable` on late-stage node version)
 1. clone this repo with HTTPS
 1. run `yarn` and `yarn jfdi`
+  - install homebrew formulae and casks (manually if necessary)
 1. change repo remote to use SSH
 
 
