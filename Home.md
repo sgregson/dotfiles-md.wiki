@@ -12,3 +12,7 @@ New machine installation:
 1. clone this repo with HTTPS
 1. run `yarn` and `yarn jfdi`
 1. change repo remote to use SSH
+
+
+TODO:
+- add command to make keyboard click on tap
